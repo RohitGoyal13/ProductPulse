@@ -353,60 +353,254 @@ nav {
 }
 
 .organize-section {
+  display: flex;
   background-color: #ffffff;
   width: 1777px;
+  height: 924px;
   display: flex;
   justify-content: center;
   padding: 226px 82px;
+  gap: 10px;
 }
 
 .organize-wrapper {
-  width: 100%;
-  max-width: 1613px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    width: 1241.3px;
+    height: 472px;
+    padding-top: 43px;
+    padding-bottom: 43px;
 }
 
 .organize-text {
   display: flex;
   flex-direction: column;
-  gap: 30px;
-  width: 50%;
-  max-width: 600px;
+  width: 530px;
+  height: 357px;
 }
 
 .organize-title {
+  display: flex;
   font-size: 48px;
   font-weight: 400;
   line-height: 55px;
   color: #252B42;
+  width: 333px;
+  height: 110px;
+  padding: 10px 0 10px 0;
+  gap:10px;
+  margin: 10px 0px 25px 0;
 }
 
 .organize-subtitle {
+  display: flex;
   font-size: 28px;
   font-weight: 400;
   line-height: 40px;
   color: #374754;
+  padding: 10px 0 10px 0;
+  width: 530px;
+  height: 100px;
+  gap: 10px;
 }
 
 .organize-text .cta-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 236px;
-  height: 52px;
+  height: 60px;
   border-radius: 35px;
   background-color: #2091F9;
   color: #ffffff;
   font-size: 20px;
   font-weight: 700;
-  line-height: 20px;
+  line-height: 28px;
   border: none;
   cursor: pointer;
+  margin-top: 60px;
+  padding: 16px 0 16px 0;
 }
 
-.organize-image img {
-  max-width: 630px;
-  height: auto;
+.screen-content {
+  position: relative;
+  width: 646.07px;
+  height: 370.77px;
+}
+
+.macbook-pro {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.screen-mask {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.screen-background,
+.screen-mockup,
+.base,
+.base-bottom,
+.grip {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.screen-background {
+  width: 509.56px;
+  height: 342.83px;
+  left: 56.37px;
+  z-index: 1;
+  border-radius: 16.19px 16.19px 0 0;
+}
+
+.screen-mockup {
+  width: 481.42px;
+  height: 300.86px;
+  left: 72px;
+  top: 18px;
+  z-index: 2;
+}
+
+.base {
+  width: 624.46px;
+  height: 12.9px;
+  top: 335px;
+  z-index: 3;
+}
+
+.base-bottom {
+  width: 624.46px;
+  height: 7.27px;
+  top: 342px;
+  z-index: 4;
+}
+
+.grip {
+  width: 83.48px;
+  height: 7.74px;
+  top: 330px;
+  left: 268.03px;
+  z-index: 5;
+}
+
+
+.newsletter-content {
+  display: flex;
+  gap: 50px;
+  width: 1548.23px;
+  height: 638px;
+  padding: 0 50px;
+  align-items: center;
+  margin: 44px 168.5px 0 60.27px;
+}
+
+.newsletter-left img {
+  width: 854.23px;
+  height: 532px;
+}
+
+.newsletter-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 554px;
+  height: 500px;
+  padding: 0 63px;
+}
+
+.newsletter-right-top {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 121px 163px 0 63px;
+  width: 318px;
+  height:165px;
+}
+
+.newsletter-right-top p {
+  font-size: 20px;
+  font-weight: 700;
+  color: #252b42;
+  line-height: 28px;
+  letter-spacing: 0.1px;
+}
+
+.newsletter-heading {
+  font-size: 48px;
+  font-weight: 400;
+  color: #252B42;
+  line-height: 55px;
+  padding: 10px 0;
+}
+
+.newletter-right-down {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 480px;
+  height: 199px;
+  padding: 10px;
+  margin: 0 1px 0 63px;
+}
+
+.newsletter-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #252B42;
+  line-height: 28px;
+  height: 28px;
+}
+
+.newletter-right-down p:not(.newsletter-text) {
+  font-size: 18px;
+  font-weight: 400;
+  color: #374754;
+  line-height: 25px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 12px;
+  padding: 34px 0;
+}
+
+.newsletter-input {
+  padding: 16px 24px;
+  font-size: 16px;
+  border: none;
+  background-color: #F5F5F5;
+  border-radius: 50px;
+  width: 250px;
+  outline: none;
+}
+
+.newsletter-input::placeholder {
+  color: #737373;
+  font-size: 14px;
+}
+
+.newsletter-button {
+  padding: 16px 32px;
+  background-color: #2091F9;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 700;
+  font-style: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-button:hover {
+  background-color: #1676d1;
 }
 
 
