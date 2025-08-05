@@ -766,10 +766,353 @@ nav {
 }
 
 
+/* PRICING SECTION */
+.pricing {
+  background-color: #252b42; /* dark background as per image */
+  width: 1777px;
+  height: 1155px;
+  padding: 100px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+  margin-top: 100px;
+}
+
+.pricing-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  width: 550px;
+  height: 182px;
+}
+
+.pricing-title {
+  font-size: 48px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 55px;
+  letter-spacing: 0.2px;
+}
+
+.pricing-subtitle {
+  font-size: 28px;
+  font-weight: 400;
+  color: #ffffff;
+  text-align: center;
+  line-height: 40px;
+  letter-spacing: 0.2px;
+  width: 530px;
+  height: 80px;
+}
+
+/* Calendars Wrapper */
+.calendars-div {
+  display: flex;
+  justify-content: center;
+  gap:50px;
+  flex-wrap: wrap;
+  width: 1105px;
+  height: 693px;
+}
+
+/* Base Card Style */
+.calender-1, .calender-2, .calender-3 {
+  background-color: #ffffff;
+  border-radius: 10px;
+  width: 335px;
+  height: 607px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  border: 1px;
+  color: #252b42;
+  border-radius: 10px;
+  box-shadow: 0px 13px 19px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.calender-2 {
+  background-color: #2091f9;
+  color: #ffffff;
+  transform: scale(1.05);
+  height: 693px;
+}
+
+.calender-1, .calender-3{
+    margin-top: 43px;
+}
+
+/* Top Section */
+.calender-1-top {
+  text-align: center;
+}
+
+.calender-2-top {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.calender-1-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.calender-1-subtitle {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+/* Middle Section – Price Display */
+.calender-1-middle {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+  font-weight: bold;
+  margin-top:30px;
+}
+
+.dollar-divs-3{
+    width: 185px;
+    height: 61px;
+    margin: 30px 75px 0 38px;
+}
+
+/* Features List */
+.calender-1-bottom-last {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 30px 40px 0 30px;
+  text-align: center;
+}
+
+.calender-1-bottom-last p {
+   display: flex;
+  font-size: 16px;
+  font-weight: 400;
+  color: inherit;
+  padding: 10px;
+  gap: 10px;
+}
+
+/* Order Button */
+.calendar-1-bottom {
+  display: flex;
+  justify-content: center;
+}
+
+.pricing-button {
+  background-color: #2091f9;
+  color: #ffffff;
+  border: none;
+  padding: 18px 38px;
+  border-radius: 35px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 30px;
+  width: 255px;
+  height: 52px;
+}
+
+.calender-2 .pricing-button {
+  background-color: #ffffff;
+  color: #2091f9;
+}
+
+
+/*
+Contact Section
+*/
+
+.contact {
+  background-color: #fff;
+  width: 1440px;
+  height: 1206px;
+  display: flex;
+  justify-content: center;
+  margin: 0 168.5px;
+}
+
+.contact-div {
+  width: 1211px;
+  height: 1001px;
+  display: flex;
+  padding: 50px 0;
+  flex-direction: column;
+  align-items: center;
+  margin: 153px 114.5px 52px 114.5px
+}
+
+.contact-title-div {
+  text-align: center;
+  margin: 50px 330.5px 0 330.5px;
+  width: 550px;
+  height: 182px;
+}
+
+.contact-title {
+  color:#252B42;
+  text-align:center;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 55px;
+  margin-bottom: 17px;
+}
+
+.contact-title-div p {
+  font-size: 28px;
+  line-height: 40px;
+  color: #374754;
+  font-weight: 400;
+}
+
+.master-div-contact {
+  display: flex;
+  justify-content: space-between;
+  width: 1211px;
+  height: 669px;
+  gap: 50px;
+  margin: 50px 0;
+}
+
+/* Left form box */
+.contactus-form {
+  width: 453px;
+  height: 669px;
+  background-color: #ffffff;
+  padding: 52px 50px;
+  border-radius: 20px;
+  box-shadow: 0px 13px 19px rgba(0,0,0,0.7);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #252b42;
+  margin-bottom: 10px;
+  text-align: center;
+  line-height: 28px;
+}
+
+.contactus-form input,
+.contactus-form textarea {
+  width: 353px;
+  height: 54px;
+  padding: 19px 20px;
+  border: none;
+  border-radius: 39px;
+  background-color: #f5f5f5;
+  font-size: 16px;
+  color: #18171D;
+  margin-bottom:45px;
+}
+
+.contactus-form textarea {
+  height: 193px;
+  border-radius: 0px;
+  resize: none;
+}
+
+.send-button {
+  width: 145px;
+  padding: 15px 0;
+  background-color: #2091F9;
+  color: #fff;
+  border: none;
+  border-radius: 35px;
+  font-size: 20px;
+  font-style: bold;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Right side */
+.map-master {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 708px;
+  height: 612.17px;
+}
+
+.map-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  height: 108px;
+  width: 708px;
+}
+
+.map-header-item-1 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 16px;
+  color: #374754;
+  flex: 1;
+  width: 304px;
+  text-align: center;
+}
+
+.map-header-item-2 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 16px;
+  color: #374754;
+  flex: 1;
+  width: 132px;
+  text-align: center;
+}
+
+.map-header-item-3 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 16px;
+  color: #374754;
+  flex: 1;
+  width: 242px;
+  text-align: center;
+}
 
 
 
+.map-header-item img {
+  width: 24px;
+  height: 24px;
+}
 
+.map-image img {
+  width: 516px;
+  border-radius: 12px;
+  margin: 60px 96px 0 96px;
+  padding: 10px 0;
+}
 
+.map-docs {
+  display: flex;
+  gap: 24px;
+  margin: 60px 0px 10px 10px;
+}
 
-
+.map-docs img {
+  width: 41px;
+  height: 41px;
+  cursor: pointer;
+}
