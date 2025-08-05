@@ -1189,7 +1189,7 @@ Contact Section
   display: flex;
   flex-direction: column;
   gap: 20px;
-  margin: 0 0 125px 73px;
+  margin: 0 0 73px 125px;
 }
 
 .footer-last-1,
