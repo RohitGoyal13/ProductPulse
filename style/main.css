@@ -1116,3 +1116,102 @@ Contact Section
   height: 41px;
   cursor: pointer;
 }
+
+
+
+/* Footer section */
+
+.footer-div {
+  background-color: #252B42;
+  padding: 150px 0px;
+  color: white;
+  width: 1777px;
+  height: 567px;
+}
+
+.footer-content {
+  width: 916px;
+  height: 267px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer-column-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 170px;
+  height: 267px;
+}
+
+.footer-column-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 186px;
+  height: 267px;
+}
+
+.footer-column-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 170px;
+  height: 267px;
+}
+
+.footer-div-heading p {
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 8px;
+  padding: 10px 0;
+}
+
+.footer-links{
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+}
+
+.footer-links p {
+  font-size: 15px;
+  color: #ffffffcc;
+  cursor: pointer;
+}
+
+.footer-links p:hover {
+  color: white;
+}
+
+.contact-column {
+  width: 209px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 0 0 125px 73px;
+}
+
+.footer-last-1,
+.footer-last-2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #ffffffcc;
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.footer-social-icons img {
+  width: 41px;
+  height: 41px;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+
