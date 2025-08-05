@@ -766,6 +766,10 @@ nav {
 }
 
 
+
+
+
+
 /* PRICING SECTION */
 .pricing {
   background-color: #252b42; /* dark background as per image */
@@ -1036,7 +1040,7 @@ Contact Section
   cursor: pointer;
 }
 
-/* Right side */
+
 .map-master {
   flex: 1;
   display: flex;
@@ -1062,9 +1066,12 @@ Contact Section
   gap: 10px;
   font-size: 16px;
   color: #374754;
-  flex: 1;
   width: 304px;
+  height: 108px;
   text-align: center;
+  line-height: 23px;
+  letter-spacing: 0.1px;
+  padding-top:10px;
 }
 
 .map-header-item-2 {
@@ -1098,7 +1105,7 @@ Contact Section
   height: 24px;
 }
 
-.map-image img {
+.map-image{
   width: 516px;
   border-radius: 12px;
   margin: 60px 96px 0 96px;
@@ -1213,5 +1220,52 @@ Contact Section
   height: 41px;
   cursor: pointer;
   filter: brightness(0) invert(1);
+}
+
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none; /* Hidden by default */
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Modal Box */
+.modal-content {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 400px;
+  font-size: 20px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+}
+
+.modal-content p{
+    color: #2091F9;
+    font-weight: 700;
+}
+
+/* Close Button */
+.modal-content button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #2091F9;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Prevent scroll on body when modal is open */
+.no-scroll {
+  overflow: hidden;
 }
 

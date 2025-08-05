@@ -286,7 +286,7 @@
       <!-- Left Side Form -->
       <div class="contactus-form">
         <p class="form-title">Contact Us</p>
-        <form>
+        <form id="contact-form">
           <input type="text" placeholder="Your Name" class="text-start" required>
           <input type="email" placeholder="Your Email" class="email-start" required>
           <textarea placeholder="Your Message" class="message-textarea"></textarea>
@@ -299,7 +299,7 @@
         <div class="map-header">
           <div class="map-header-item-1">
             <img src="assets/JoshTech/Page-3/mapicon-1.png" alt="location">
-            <p>6386 Spring St undefined Anchorage,<br>Georgia 12473 United States</p>
+            <p>6386 Spring St undefined Anchorage, <br>Georgia 12473 United States</p>
           </div>
           <div class="map-header-item-2">
             <img src="assets/JoshTech/Page-3/mapicon-2.png" alt="phone">
@@ -311,9 +311,13 @@
           </div>
         </div>
 
-        <div class="map-image">
-          <img src="assets/JoshTech/Page-3/mapicon-4.png" alt="map" class="map-image-prop">
+       <div class="map-image">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3726.0643993335716!2d79.02418613433836!3d20.949928803207776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c0529518230f%3A0x45b76be0621cbb88!2sIndian%20Institute%20of%20Information%20Technology%2C%20Nagpur%20(IIITN)!5e0!3m2!1sen!2sin!4v1754386273734!5m2!1sen!2sin" 
+        width="600" height="450" style="border:0;"
+         allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
         </div>
+
 
         <div class="map-footer">
           <div class="map-docs">
@@ -391,6 +395,14 @@
 
   </div>
 </footer>
+
+<!-- Success Modal -->
+<div id="success-modal" class="modal-overlay">
+  <div class="modal-content">
+    <p>Your query sent successfully</p>
+    <button id="close-modal">Close</button>
+  </div>
+</div>
 
 
     <script src="./scripts/main.js"></script>
