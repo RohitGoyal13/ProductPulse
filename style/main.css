@@ -670,6 +670,8 @@ nav {
     border: none;
 }
 
+/* Testimonial Section */
+
 .testimonial-section {
   text-align: center;
   padding: 100px 0;
@@ -766,6 +768,15 @@ nav {
 }
 
 
+.testimonial-slide {
+  display: none;
+}
+
+.testimonial-slide.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 
 
 
